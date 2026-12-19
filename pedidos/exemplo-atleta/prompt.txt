@@ -1,0 +1,6 @@
+formato: 9:16
+duracao: 5
+qualidade: rascunho
+seed: 2027
+---
+Cinematic sports campaign shot, vertical frame. A bald, bearded Brazilian jiu-jitsu athlete in a black gi with gold embroidery and a blue belt kneels in profile on the mat, palms open, gaze lifted. He stays still; only a slow breath moves his chest. The camera makes one slow, steady dolly-in toward his face. Warm golden light, deep black shadows, shallow depth of field, fine dust drifting in the light. His face, beard, gi patches and belt remain exactly as in the first frame. Audio: the low hum of a large arena, a distant crowd, one deep slow breath, then a single deep cinematic drum hit. No speech, no music.

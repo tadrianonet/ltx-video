@@ -1,0 +1,5 @@
+formato: 16:9
+duracao: 5
+qualidade: rascunho
+---
+Wide cinematic shot of an empty jiu-jitsu academy at dawn. Golden sunlight enters through tall windows and crosses the dark grey mats, with dust floating in the beams. A black belt rests folded in the center of the mat. The camera glides slowly forward at floor level. Audio: quiet room tone, birds outside, a wooden door creaking open and soft bare footsteps approaching. No speech, no music.

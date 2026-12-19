@@ -1,0 +1,6 @@
+saidas/*
+!saidas/.gitignore
+!saidas/.gitkeep
+.DS_Store
+__pycache__/
+*.pyc

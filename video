@@ -1,0 +1,9 @@
+#!/bin/bash
+# Atalho: ./video ajuda
+set -euo pipefail
+DIR="$(cd "$(dirname "$0")" && pwd)"
+export PATH="$HOME/.homebrew/bin:/opt/homebrew/bin:$HOME/.local/bin:$PATH"
+LAR="${LTX_LAR:-$HOME/ltx-local}"; PY="$LAR/ltx-2-mlx/.venv/bin/python"
+if [ "${1:-}" = instalar ]; then exec "$DIR/instalar.sh"; fi
+[ -x "$PY" ] || PY=python3
+exec "$PY" "$DIR/gerar.py" "$@"
